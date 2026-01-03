@@ -1,0 +1,14 @@
+Home,Products
+Home,About
+Home,Blog
+Products,Home
+Products,Pricing
+Pricing,Home
+Blog,Products
+Blog,Pricing
+Blog,Article
+Article,Pricing
+About,Home
+About,Contact
+About,Legal
+Contact,Home

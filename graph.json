@@ -1,0 +1,10 @@
+{
+    "Home": ["Products", "About", "Blog"],
+    "Products": ["Home", "Pricing"],
+    "Pricing": ["Home"],
+    "Blog": ["Products", "Pricing", "Article"],
+    "Article": ["Pricing"],
+    "About": ["Home", "Contact", "Legal"],
+    "Contact": ["Home"],
+    "Legal": []
+}
